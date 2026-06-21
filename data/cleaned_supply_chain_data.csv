@@ -1,0 +1,11 @@
+Order ID,Order Date,Product,Category,Supplier,Warehouse,Region,Stock Level,Reorder Level,Order Quantity,Inventory Value,Lead Time Days,Delivery Days,Shipping Cost,Carrier,Delivery Status,Reorder Alert,Delay Status,Month,Inventory Turnover
+1001,2025-01-05,Laptop,Electronics,Supplier A,WH-1,North,120,50,20,120000,5,4,500,BlueDart,On Time,False,False,January,0.17
+1002,2025-01-06,Mouse,Electronics,Supplier B,WH-2,South,40,50,100,20000,7,9,300,DTDC,Delayed,True,True,January,2.5
+1003,2025-01-08,Keyboard,Electronics,Supplier A,WH-1,East,75,40,50,30000,4,4,250,BlueDart,On Time,False,False,January,0.67
+1004,2025-01-10,Monitor,Electronics,Supplier C,WH-3,West,20,30,15,45000,8,10,600,Delhivery,Delayed,True,True,January,0.75
+1005,2025-01-12,Printer,Office,Supplier D,WH-2,North,60,25,10,25000,6,5,450,DTDC,On Time,False,False,January,0.17
+1006,2025-01-15,Scanner,Office,Supplier D,WH-2,South,15,20,8,18000,9,12,550,Delhivery,Delayed,True,True,January,0.53
+1007,2025-01-18,Tablet,Electronics,Supplier B,WH-1,East,90,40,25,80000,5,5,400,BlueDart,On Time,False,False,January,0.28
+1008,2025-01-20,Router,Networking,Supplier C,WH-3,West,35,30,30,15000,7,8,350,DTDC,Delayed,False,True,January,0.86
+1009,2025-01-22,Switch,Networking,Supplier A,WH-1,North,110,50,20,50000,4,3,280,BlueDart,On Time,False,False,January,0.18
+1010,2025-01-25,Server,IT,Supplier E,WH-4,South,10,15,5,250000,12,15,1200,Delhivery,Delayed,True,True,January,0.5
